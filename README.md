@@ -13,7 +13,7 @@ The objective of this project is to develop a BMI Calculator using Node.js and E
 
 First, I created a Node.js project using `npm init -y` and installed Express using `npm install express`.
 
-I created the main server file `server.js` and a `public` folder containing HTML and CSS files.<img width="256" height="172" alt="Screenshot 2026-12-10 143412" src="https://github.com/user-attachments/assets/eeb0a30c-8ea5-4726-94cb-407f3444ac78" />
+I created the main server file `server.js` and a `public` folder containing HTML and CSS files.
 
 
 <img width="186" height="178" alt="Screenshot 2026-12-10 185408" src="https://github.com/user-attachments/assets/3f1abca0-890f-4871-b85e-2621a18a6b70" />
@@ -52,8 +52,8 @@ The background color changes depending on the BMI category:
 - Blue - Underweight
 - Orange – Overweight
 - Red – Obese
-- 
-<img width="256" height="172" alt="Screenshot 2026-12-10 143412" src="https://github.com/user-attachments/assets/3a31e455-9ac5-45d8-9b0b-bf41bdfef30c" />
+
+<img width="722" height="508" alt="Screenshot 2026-12-10 185644" src="https://github.com/user-attachments/assets/365c6419-2f58-4342-a1e3-0dce049a9f22" />
 
 <img width="718" height="501" alt="Screenshot 2026-12-10 185743" src="https://github.com/user-attachments/assets/b4f6e1f1-4dec-49cc-870b-eba711e5bdc6" />
 
